@@ -1183,6 +1183,14 @@ body {
   .didak-specimen__character {
     font-size: 22px;
   }
+
+.project-gallery__item video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+   
 }
 
 /* MOBILE */
